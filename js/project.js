@@ -23,3 +23,17 @@ if("IntersectionObserver" in window){
   items.forEach(el => observer.observe(el));
   document.documentElement.classList.add("js");
 }
+
+document.querySelectorAll(".case-comparison__range").forEach(range => {
+  const frame = range.parentElement;
+
+  function updateComparison() {
+    const before = range.valueAsNumber;
+    frame.style.setProperty("--comparison-position", `${before}%`);
+    range.setAttribute("aria-valuetext", `${before}% before, ${100 - before}% after`);
+  }
+
+  range.addEventListener("input", updateComparison);
+  updateComparison();
+  range.hidden = false;
+});
