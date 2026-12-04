@@ -28,9 +28,9 @@ document.querySelectorAll(".case-comparison__range").forEach(range => {
   const frame = range.parentElement;
 
   function updateComparison() {
-    const before = range.valueAsNumber;
-    frame.style.setProperty("--comparison-position", `${before}%`);
-    range.setAttribute("aria-valuetext", `${before}% before, ${100 - before}% after`);
+    const position = range.valueAsNumber;
+    frame.style.setProperty("--comparison-position", `${position}%`);
+    range.setAttribute("aria-valuetext", `Divider ${position}% from the left`);
   }
 
   range.addEventListener("input", updateComparison);

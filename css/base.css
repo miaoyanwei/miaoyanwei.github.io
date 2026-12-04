@@ -5,6 +5,17 @@
 
 *{ box-sizing:border-box; }
 button{ border-radius:var(--radius-pill); }
+.icon-button{
+  width:var(--vbg-control-height-touch);
+  height:var(--vbg-control-height-touch);
+  padding:0;
+}
+.icon-button[data-variant="outline"]{
+  border-radius:var(--radius-pill);
+}
+.icon-button[data-variant="outline"]:where(:not(:hover, :active)){
+  background:transparent;
+}
 svg.lucide{
   width:var(--icon-size);
   height:var(--icon-size);
