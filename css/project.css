@@ -296,6 +296,20 @@ img.case-image{
   height:auto;
   padding:0;
 }
+img.case-image--wide{
+  object-fit:cover;
+}
+.case-image--contained{
+  position:relative;
+}
+.case-image--contained > img{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  padding:inherit;
+  object-fit:scale-down;
+}
 .case-video-frame{
   position:relative;
   overflow:hidden;
@@ -319,15 +333,19 @@ img.case-image{
   grid-template-columns:repeat(2, minmax(0, 1fr));
   gap:var(--vbg-space-6);
 }
+.case-image-pair > .case-copy{
+  align-content:center;
+}
 .case-image figcaption{ margin:0; }
 
-.case-comparison{
+.case-captioned-media{
   display:grid;
   justify-items:center;
   gap:var(--vbg-space-4);
   margin:0;
   text-align:center;
 }
+.case-captioned-media > .case-image{ width:100%; }
 .case-comparison__frame{
   --comparison-target:var(--vbg-control-height-touch);
   position:relative;
