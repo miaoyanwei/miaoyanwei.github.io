@@ -228,6 +228,10 @@ body.project-page{
 .case-section{
   gap:clamp(var(--vbg-space-8), 5vw, var(--vbg-space-12));
 }
+.case-section--divided{
+  border-block-start:1px solid var(--vbg-border-subtle);
+  padding-block-start:var(--vbg-space-8);
+}
 .case-study :is(.case-copy > p:not(.vbg-label), .case-goals dd){
   max-width:var(--case-reading-width);
   color:var(--vbg-text-secondary);
@@ -315,7 +319,7 @@ img.case-image--wide{
   overflow:hidden;
   padding:0;
 }
-.case-video{
+.case-video-frame > :is(video, img){
   position:absolute;
   inset:0;
   width:100%;
@@ -333,6 +337,14 @@ img.case-image--wide{
   grid-template-columns:repeat(2, minmax(0, 1fr));
   gap:var(--vbg-space-6);
 }
+.case-image-pair--wide-height{
+  container-type:inline-size;
+  align-items:start;
+}
+.case-image-pair--wide-height img.case-image{
+  height:calc(100cqw * 9 / 16);
+  object-fit:cover;
+}
 .case-image-pair > .case-copy{
   align-content:center;
 }
@@ -343,9 +355,12 @@ img.case-image--wide{
   justify-items:center;
   gap:var(--vbg-space-4);
   margin:0;
-  text-align:center;
 }
 .case-captioned-media > .case-image{ width:100%; }
+.case-captioned-media > figcaption{
+  justify-self:stretch;
+  text-align:left;
+}
 .case-comparison__frame{
   --comparison-target:var(--vbg-control-height-touch);
   position:relative;
@@ -447,6 +462,7 @@ img.case-image--wide{
   .case-goals{ column-gap:var(--vbg-space-6); }
   .case-split,
   .case-image-pair{ grid-template-columns:minmax(0, 1fr); }
+  .case-image-pair--wide-height img.case-image{ object-fit:contain; }
 }
 @media (max-width:400px){
   .case-goals{ grid-template-columns:minmax(0, 1fr); }
