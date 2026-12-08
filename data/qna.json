@@ -58,11 +58,11 @@
   },
   {
     "question": "What have you been working on? What's your work experience?",
-    "answer": "Currently, I’m working at a Berlin-based start-up, helping build the Consenter ecosystem from 0 to 1. It’s closely connected to European data protection law ⚖️, so a big part of my work is about turning complex legal terms and processes into something everyday users can understand.\n[[bubble]]\nBefore that, I worked in-house at a telecommunications company, leading the design of GlocalMe mobile application. It’s a little bit e-commerce, a little bit IoT.\n[[bubble]]\nI’ve also worked on research and consultancy projects with organisations including Fraunhofer ISI, the Max Planck Institute for Meteorology, Favorite Medium, etc.\n[[card: Consenter | assets/consenter-card.webp | projects/consenter.html]]\n[[card: GlocalMe | assets/glocalme-card.webp | projects/glocalme.html]]\n[[suggest: Tell me about your other projects.]]"
+    "answer": "- Currently, I’m working at a Berlin-based start-up, helping build the Consenter ecosystem from 0 to 1.\n- Before that, I worked in-house at a telecommunications company, leading the design of GlocalMe mobile application.\n[[bubble]]\nI’ve also worked on research and consultancy projects with organisations including Fraunhofer ISI, the Max Planck Institute for Meteorology, Favorite Medium, etc.\n[[card: Consenter | assets/consenter-card.webp | projects/consenter.html]]\n[[card: GlocalMe | assets/glocalme-card.webp | projects/glocalme.html]]\n[[suggest: What are your other projects?]]"
   },
   {
     "question": "What are your other projects?",
-    "answer": "I built a recommender system for home energy systems at Fraunhofer ISI. I provided consulting to the Max Planck Institute for Meteorology on user-centred design approaches. And with Favorite Medium, we evaluated Ableton’s checkout flows to identify UX and cultural issues, then developed design guidelines tailored to APEC markets.\n[[bubble]]\nI’ve also co-authored a publication with some great colleagues from the University of Siegen, exploring how Pepper robots could be used to support an aging society.\n[[bubble]]\nOutside of work, I have some other projects, including Cow Defense, a small game project; SmartQA, an LLM-powered question-answering bot (which is what you’re talking to now); and CamPlayer, a service that lets you play IP camera streams live from anywhere. And there’s more, go explore!\n[[suggest: Home Energy Recommender | Pepper Robot & Ageing Society | Ableton Checkout | Autonomous Driving | Cow Defense | SmartQA | IPCamOnWeb ]]"
+    "answer": "Here are a few more projects I’ve worked on.\n- Home energy recommender. At Fraunhofer ISI, I built a tool to help people choose a home energy system.\n- User-centred design consulting. I advised the Max Planck Institute for Meteorology on user-centred design.\n- Ableton checkout. With Favorite Medium, I evaluated the checkout flow and helped develop design guidelines for Asia-Pacific markets.\n- Pepper and ageing. I co-authored a study with colleagues at the University of Siegen on how a social robot could support older adults.\n- Autonomous driving. In a student project with Jaguar Land Rover, I explored how interaction design could help build trust in automated driving.\n[[bubble]]\nIn addition, here’re a few things I’ve built on the side.\n- Cow Defense. A small game I built with Raphael.\n- SmartQA. The chatbot you’re talking to right now.\n- StreamCat. A tool for watching live IP camera streams.\n[[suggest: Home Energy Recommender | Pepper Robot & Ageing Society | Ableton Checkout | Autonomous Driving | Cow Defense | SmartQA | StreamCat ]]"
   },
   {
     "question": "What’s your design workflow like?",
@@ -129,8 +129,8 @@
     "answer": "SmartQA is literally me, a question-answering bot. I only answer questions I’ve been prepared for. You don’t have to ask in exactly the way how the question is formulated. Ask in different ways, and I’m smart enough to know what you mean."
   },
   {
-    "question": "What is the IPCamOnWeb project?",
-    "answer": "IPCamOnWeb is my most recent project. It’s a SaaS service that lets you watch IP camera streams live from anywhere. Raphael and I seriously considered turning it into a real business. Let's see. 👀"
+    "question": "What is the StreamCat project?",
+    "answer": "StreamCat is my most recent project. It’s a SaaS service that lets you watch IP camera streams live from anywhere. Raphael and I seriously considered turning it into a real business. Let's see. 👀"
   },
   {
     "question": "What is Giraffe?",
