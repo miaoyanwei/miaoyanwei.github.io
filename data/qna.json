@@ -106,12 +106,8 @@
     "answer": "One challenge of being a UX designer is that we’re trained to be empathetic. We’re taught to be a good listener, understand people’s frustrations and needs, and avoid judging or dismissing their experiences. We try to see things from different perspectives so that we can design solutions that genuinely address users’ problems.\nBut I think that same quality can sometimes make designers vulnerable. When you’re used to listening, understanding, and trying to accommodate different perspectives, it can be difficult to separate empathy from taking on responsibilities that are not yours.\nI’ve seen designers struggle with this, and I’m part of that group myself. I think one of the things we need to learn is how to stay empathetic and open while also maintaining boundaries. I’m still learning how to do that myself."
   },
   {
-    "question": "What is Miao doing at Law & Innovation?",
-    "answer": "At Law & Innovation, Miao works on a novel product ecosystem from 0 to 1, including the Consenter ecosystem and related privacy and data-protection experiences."
-  },
-  {
     "question": "What is Consenter?",
-    "answer": "Consenter is a project about making digital consent simpler, clearer, and more user-friendly.\n[[bubble]]\nWe’re building an ecosystem that helps people understand why their data is being used, what they get in return, and what risks are involved, so they can make informed choices. At the same time, it helps businesses and technology providers meet privacy requirements and manage consent and privacy settings in a better way.\n[[suggest: What problems does Consenter address? | What is your role in Consenter?]]"
+    "answer": "Consenter is a set of tools that helps people make informed decisions about sharing their data. The cookie banner explains why a site asks for data and what the benefits and risks are. The Consent Agent presents one purpose at a time and lets people reuse their choices across sites. Consenter Manager helps website owners set up and update consent requests.\n[[card: Consenter | assets/consenter-card.webp | projects/consenter.html]]\n[[suggest: What problems does Consenter address? | What is your role in Consenter?]]"
   },
   {
     "question": "What is your role in Consenter?",
@@ -119,7 +115,11 @@
   },
   {
     "question": "What is the Consenter Agent?",
-    "answer": "The Consenter Agent is a consumer-facing part of the Consenter ecosystem that allows people to give and manage consent across services and contexts."
+    "answer": "The Consenter Agent is a consumer-facing part of the Consenter ecosystem that allows people to give and manage consent across services and contexts.\n[[video: assets/projects/consenter/consenter-video-01.mp4]]"
+  },
+  {
+    "question": "What is the Consenter Manager?",
+    "answer": "Consenter Manager is a web tool that helps website owners set up and update consent requests. It breaks setup into short steps to reduce cognitive load and gives immediate visual feedback on how each choice affects visitors’ privacy, helping owners spot lower-risk options.\n[[video: assets/projects/consenter/consenter-video-10.mp4]]"
   },
   {
     "question": "What problems does Consenter address?",
@@ -170,10 +170,6 @@
     "category": "Experience",
     "question": "What is the Ableton checkout project at Favorite Medium?",
     "answer": "I worked with Favorite Medium on assessing, identifying issues & discovering opportunities to improve Ableton APAC site's checkout flow 🇨🇳🇯🇵🇰🇷.\n[[bubble]]\nWe looked at Ableton’s checkout experience to spot UX and cultural issues, we also identified checkout flow best practices for e-commerce sites in the region. In the end also provided key recommendations to improve current checkout flow. My main focus was evaluating the experience for the Chinese market and contributing to design guidelines tailored to China.\n[[bubble]]\nThis project is confidential, so contact me if you want to know more."
-  },
-  {
-    "question": "What projects are shown in Miao's portfolio?",
-    "answer": "The portfolio currently highlights Consenter, GlocalMe, FLEX, a Pepper storytelling game, an Ableton checkout evaluation, and an autonomous-driving interaction project."
   },
   {
     "category": "Experience",
@@ -229,10 +225,6 @@
     "answer": "Yes. Miao has experience with web and SaaS products and currently works on a product ecosystem serving multiple stakeholder groups at Law & Innovation."
   },
   {
-    "question": "Has Miao worked on B2C products?",
-    "answer": "Yes. Miao has designed consumer-facing experiences including GlocalMe mobile applications and consumer privacy and consent experiences within the Consenter ecosystem."
-  },
-  {
     "question": "Does Miao have research experience?",
     "answer": "Yes. Miao's work includes HCI research, a master's thesis based on a design case study, user research around energy-system recommendations, and published work involving interaction with older adults and Pepper robots."
   },
@@ -247,14 +239,6 @@
   {
     "question": "What is Miao's approach to complex information?",
     "answer": "A recurring theme in Miao's work is making complex information more understandable and actionable, as shown by the home-energy recommender and privacy and consent projects."
-  },
-  {
-    "question": "What is Miao's approach to trust?",
-    "answer": "Trust is a recurring design theme in Miao's work, including the autonomous-driving project and the Consenter ecosystem, where understandable privacy and consent experiences are intended to support user confidence."
-  },
-  {
-    "question": "What is Miao's connection to privacy UX?",
-    "answer": "Miao currently works on the Consenter ecosystem at Law & Innovation, which focuses on user-friendly privacy, consent and data-protection experiences."
   },
   {
     "question": "What is Miao's experience with legal and regulatory products?",
@@ -275,10 +259,6 @@
   {
     "question": "What makes Miao's background interdisciplinary?",
     "answer": "Miao's experience combines product and UX design with HCI research, user-centred design, technology, privacy and data protection, and work across domains such as telecommunications, energy, healthcare-related interaction and autonomous driving."
-  },
-  {
-    "question": "What are Miao's notable portfolio projects?",
-    "answer": "Notable projects include Consenter, GlocalMe, the FLEX home-energy recommender, the Pepper storytelling game, Ableton checkout evaluation, and an autonomous-driving interaction concept."
   },
   {
     "question": "What is Miao currently interested in?",
