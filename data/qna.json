@@ -126,20 +126,12 @@
     "answer": "There are three big problems we’re trying to tackle:\n[[bubble]]\n- Lack of transparency. People often don’t know what happens to their data or why it’s being used.\n- Deceptive design. Consent banners can be designed to push people into saying “yes” without really understanding what they’re agreeing to.\n- Consent fatigue. People see consent banners everywhere.\n[[bubble]]\nResearch shows that when people better understand how their data is used, consent rates actually increase. Therefore, our ultimate goal is to establish an industry standard that helps restore people’s trust in data-driven innovation and services.\n[[card: Consenter | assets/consenter-card.webp | projects/consenter.html]]"
   },
   {
-    "question": "What is Miao's previous industry experience?",
-    "answer": "Before Law & Innovation, Miao worked as an in-house designer at uCloudlink, a telecommunications company in Shenzhen."
-  },
-  {
-    "question": "What did Miao do at uCloudlink?",
-    "answer": "At uCloudlink, Miao led the GlocalMe mobile applications and their derivatives and also gained hands-on experience with web and SaaS products. We improved and expanded the app across many areas. For example, we made it easier to shop for data packages, monitor usage, and get connected. Some of the features we added were device controls, usage history, promotions, and more ways to pay. We also improved how the app handled errors and made its messages clearer and friendlier."
+    "question": "What did you do at uCloudlink?",
+    "answer": "I led UX design for the GlocalMe app and also worked on web and SaaS products. I gathered requirements across teams, planned releases with R&D, and oversaw final design delivery.\n[[card: GlocalMe | assets/glocalme-card.webp | projects/glocalme.html]]"
   },
   {
     "question": "What is GlocalMe?",
-    "answer": "GlocalMe is a mobile connectivity service. Miao's portfolio describes the GlocalMe app as helping users buy data and manage devices to stay connected through GlocalMe mobile WiFi."
-  },
-  {
-    "question": "What is Miao's experience with mobile apps?",
-    "answer": "Miao led the GlocalMe mobile applications and related products at uCloudlink and therefore has substantial experience designing mobile product experiences."
+    "answer": "GlocalMe helps you stay online while travelling. The app lets you buy data packages, track your usage, and manage your GlocalMe Wi-Fi device in one place.\n[[card: GlocalMe | assets/glocalme-card.webp | projects/glocalme.html]]"
   },
   {
     "question": "Does Miao have web and SaaS experience?",
@@ -243,10 +235,6 @@
   {
     "question": "What is Miao's experience with legal and regulatory products?",
     "answer": "At Law & Innovation, Miao works in a cross-disciplinary environment involving legal, technology and design and contributes UX/UI work to privacy and data-protection products."
-  },
-  {
-    "question": "What kinds of teams has Miao worked with?",
-    "answer": "Miao has worked with multidisciplinary teams involving design, technology, legal, research and business stakeholders, including teams at Law & Innovation, uCloudlink, Fraunhofer ISI, Max Planck Institute for Meteorology and external consultancy collaborators."
   },
   {
     "question": "Has Miao worked in startups?",
