@@ -111,19 +111,19 @@
   },
   {
     "question": "What is your role in Consenter?",
-    "answer": "As the only UX designer on the team since the beginning, I translated the founder’s conceptual ideas into concrete product structures and experiences.\n[[bubble]]\nI built the information architecture for both Consenter Agent and Consenter Manager from scratch, as well as other experience layers, e.g. Consenter Banner. I also defined the main user flows, interactions, and wireframes. I tried to help shape how the whole Consenter ecosystem works from a user’s perspective."
+    "answer": "As the only UX designer on the team since the beginning, I translated the founder’s conceptual ideas into concrete product structures and experiences.\n[[bubble]]\nI built the information architecture for both Consenter Agent and Consenter Manager from scratch, as well as other experience layers, e.g. Consenter Banner. I also defined the main user flows, interactions, and wireframes. I tried to help shape how the whole Consenter ecosystem works from a user’s perspective.\n[[card: Consenter | assets/consenter-card.webp | projects/consenter.html]]"
   },
   {
     "question": "What is the Consenter Agent?",
-    "answer": "The Consenter Agent is a consumer-facing part of the Consenter ecosystem that allows people to give and manage consent across services and contexts.\n[[video: assets/projects/consenter/consenter-video-01.mp4]]"
+    "answer": "The Consenter Agent is a consumer-facing part of the Consenter ecosystem that allows people to give and manage consent across services and contexts.\n[[video: assets/projects/consenter/consenter-video-01.mp4]]\n[[card: Consenter | assets/consenter-card.webp | projects/consenter.html]]"
   },
   {
     "question": "What is the Consenter Manager?",
-    "answer": "Consenter Manager is a web tool that helps website owners set up and update consent requests. It breaks setup into short steps to reduce cognitive load and gives immediate visual feedback on how each choice affects visitors’ privacy, helping owners spot lower-risk options.\n[[video: assets/projects/consenter/consenter-video-10.mp4]]"
+    "answer": "Consenter Manager is a web tool that helps website owners set up and update consent requests. It breaks setup into short steps to reduce cognitive load and gives immediate visual feedback on how each choice affects visitors’ privacy, helping owners spot lower-risk options.\n[[video: assets/projects/consenter/consenter-video-10.mp4]]\n[[card: Consenter | assets/consenter-card.webp | projects/consenter.html]]"
   },
   {
     "question": "What problems does Consenter address?",
-    "answer": "There are three big problems we’re trying to tackle:\n[[bubble]]\nLack of transparency. People often don’t know what happens to their data or why it’s being used. Deceptive design. Consent banners can be designed to push people into saying “yes” without really understanding what they’re agreeing to. Consent fatigue. People see consent banners everywhere.\n[[bubble]]\nResearch shows that when people better understand how their data is used, consent rates actually increase. Therefore, our ultimate goal is to establish an industry standard that helps restore people’s trust in data-driven innovation and services."
+    "answer": "There are three big problems we’re trying to tackle:\n[[bubble]]\n- Lack of transparency. People often don’t know what happens to their data or why it’s being used.\n- Deceptive design. Consent banners can be designed to push people into saying “yes” without really understanding what they’re agreeing to.\n- Consent fatigue. People see consent banners everywhere.\n[[bubble]]\nResearch shows that when people better understand how their data is used, consent rates actually increase. Therefore, our ultimate goal is to establish an industry standard that helps restore people’s trust in data-driven innovation and services.\n[[card: Consenter | assets/consenter-card.webp | projects/consenter.html]]"
   },
   {
     "question": "What is Miao's previous industry experience?",
