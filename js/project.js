@@ -9,6 +9,27 @@ const STAGGER_LIMIT = 6; // caps the delay so long groups don't lag
 
 const items = document.querySelectorAll(".t-stagger-line");
 
+const goalTooltips = document.querySelectorAll(".case-goals--tooltips > div");
+
+goalTooltips.forEach(goal => {
+  const term = goal.querySelector("dt");
+  for(const event of ["pointerenter", "focus", "click"]){
+    term.addEventListener(event, () => goal.removeAttribute("data-tooltip-dismissed"));
+  }
+  term.addEventListener("click", () => term.focus());
+});
+
+if(goalTooltips.length){
+  document.addEventListener("keydown", event => {
+    if(event.key !== "Escape") return;
+    goalTooltips.forEach(goal => {
+      if(goal.matches(":hover, :focus-within")){
+        goal.setAttribute("data-tooltip-dismissed", "");
+      }
+    });
+  });
+}
+
 if("IntersectionObserver" in window){
   const observer = new IntersectionObserver((entries)=>{
     entries

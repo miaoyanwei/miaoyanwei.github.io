@@ -232,7 +232,7 @@ body.project-page{
   border-block-start:1px solid var(--vbg-border-subtle);
   padding-block-start:var(--vbg-space-8);
 }
-.case-study :is(.case-copy > p:not(.vbg-label), .case-goals dd){
+.case-study :is(.case-copy > p:not(.vbg-label), .case-goals dd:not([role="tooltip"])){
   max-width:var(--case-reading-width);
   color:var(--vbg-text-secondary);
 }
@@ -273,6 +273,35 @@ body.project-page{
 .case-goals dt{
   font-size:var(--vbg-type-body);
   font-weight:var(--vbg-weight-semibold);
+}
+.case-goals--tooltips > div{
+  position:relative;
+}
+.case-goals--tooltips dt{
+  width:fit-content;
+  cursor:help;
+}
+.case-goals--tooltips dt:focus-visible{
+  outline:2px solid var(--vbg-focus);
+  outline-offset:var(--vbg-space-1);
+}
+.case-goals--tooltips dd[role="tooltip"]{
+  position:absolute;
+  inset:100% auto auto 0;
+  width:min(100%, 20rem);
+  margin:0;
+  padding:var(--vbg-space-2) var(--vbg-space-3);
+  border:1px solid var(--vbg-border-default);
+  border-radius:var(--vbg-radius);
+  background:var(--vbg-surface-contrast);
+  color:var(--vbg-text-on-contrast);
+  visibility:hidden;
+}
+.case-goals--tooltips > div:not([data-tooltip-dismissed]):has(dt:hover, dt:focus, dd:hover){
+  z-index:1;
+}
+.case-goals--tooltips > div:not([data-tooltip-dismissed]):has(dt:hover, dt:focus, dd:hover) dd{
+  visibility:visible;
 }
 .case-split{
   gap:clamp(var(--vbg-space-8), 6vw, var(--vbg-space-16));
