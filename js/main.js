@@ -26,8 +26,16 @@ const disclaimerTrigger = disclaimer.querySelector(".disclaimer-trigger");
 for(const event of ["pointerenter", "focus"]){
   disclaimerTrigger.addEventListener(event, ()=>disclaimer.removeAttribute("data-tooltip-dismissed"));
 }
+const disclaimerQuestion = disclaimer.querySelector(".disclaimer-question");
+disclaimerQuestion.addEventListener("click", ()=>{
+  getAudioContext();
+  document.getElementById("composerInput").focus();
+  disclaimer.setAttribute("data-tooltip-dismissed", "");
+  handleUserInput("What is SmartQA?");
+});
 document.addEventListener("keydown", event=>{
   if(event.key === "Escape" && disclaimer.matches(":hover, :focus-within")){
+    if(document.activeElement === disclaimerQuestion) disclaimerTrigger.focus();
     disclaimer.setAttribute("data-tooltip-dismissed", "");
   }
 });

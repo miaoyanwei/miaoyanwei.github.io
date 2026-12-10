@@ -200,10 +200,10 @@
   cursor:help;
   text-align:center;
 }
-.disclaimer-mobile{ display:none; }
-@media (max-width:600px){
-  .disclaimer-desktop{ display:none; }
-  .disclaimer-mobile{ display:inline; }
+.disclaimer-art{
+  display:block;
+  max-width:100%;
+  margin-block:calc((1lh - 15px) / 2);
 }
 .disclaimer-trigger:focus-visible{
   outline:2px solid var(--vbg-focus);
@@ -223,12 +223,28 @@
   color:var(--vbg-text-on-contrast);
   visibility:hidden;
 }
+#disclaimer .disclaimer-question{
+  display:inline-block;
+  min-height:0;
+  padding:0;
+  border:0;
+  border-radius:0;
+  background:none;
+  color:inherit;
+  font:inherit;
+  text-decoration:underline;
+  cursor:pointer;
+}
+.disclaimer-question:focus-visible{
+  outline:2px solid currentColor;
+  outline-offset:2px;
+}
 .disclaimer-tooltip::after{
   content:"";
   position:absolute;
   inset:100% 0 auto;
   height:var(--vbg-space-2);
 }
-.disclaimer:not([data-tooltip-dismissed]):has(.disclaimer-trigger:hover, .disclaimer-trigger:focus, .disclaimer-tooltip:hover) .disclaimer-tooltip{
+.disclaimer:not([data-tooltip-dismissed]):has(.disclaimer-trigger:hover, .disclaimer-trigger:focus, .disclaimer-tooltip:hover, .disclaimer-tooltip:focus-within) .disclaimer-tooltip{
   visibility:visible;
 }
