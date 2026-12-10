@@ -1,6 +1,6 @@
 /* =========================================================
    layout.css — structural positioning: the app shell, header,
-   smiley stage, scroll area and composer. Visual styling of
+   scroll area and composer. Visual styling of
    the things that live inside them (bubbles, chips, file
    cards) is in components.css.
    ========================================================= */
@@ -110,22 +110,6 @@
 .brand-version{
   font-size:var(--vbg-type-label);
   color:var(--muted);
-}
-
-/* ---------- smiley ---------- */
-#smiley {
-  width: min(160px, 160px);
-  height: min(160px, 160px);
-  position: relative;
-  align-self:center;
-}
-#smiley svg {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  display: block;
 }
 
 /* ---------- chat scroll ---------- */

@@ -11,7 +11,6 @@
   --bubble:var(--vbg-surface-secondary);
   --bubble-line:var(--vbg-border-default);
   --accent:var(--vbg-gray-600);
-  --smiley-fill:var(--accent);
   --text:var(--vbg-text-primary);
   --muted:var(--vbg-text-secondary);
   --overlay-bg:color-mix(in srgb, var(--vbg-surface-primary) 92%, transparent);
