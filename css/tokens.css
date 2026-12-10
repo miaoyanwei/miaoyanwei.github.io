@@ -13,6 +13,7 @@
   --accent:var(--vbg-gray-600);
   --text:var(--vbg-text-primary);
   --muted:var(--vbg-text-secondary);
+  --composer-placeholder:color-mix(in oklab, var(--vbg-gray-800) 75%, var(--muted));
   --overlay-bg:color-mix(in srgb, var(--vbg-surface-primary) 92%, transparent);
   --radius-media:var(--vbg-radius);
   --radius-pill:999px;

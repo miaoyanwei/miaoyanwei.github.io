@@ -160,7 +160,7 @@
   font-size:var(--font-composer-size);
 }
 .composer input::placeholder{
-  color:var(--muted);
+  color:var(--composer-placeholder);
 }
 .composer input:focus{
   outline:none;
