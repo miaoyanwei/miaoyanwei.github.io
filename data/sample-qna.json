@@ -29,6 +29,10 @@
     {
       "question": "Question 8?",
       "answer": "Answer with a bullet list. Start each item on a new line with a hyphen and a space.\n- First item\n- Second item\n- Third item"
+    },
+    {
+      "question": "Question 9?",
+      "answer": "Read [[link: my website | https://example.com]] or email me at [[link: hello@example.com | mailto:hello@example.com]]."
     }
   ]
 }

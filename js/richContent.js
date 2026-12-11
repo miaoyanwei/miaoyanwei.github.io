@@ -92,6 +92,31 @@ function buildLinkCard(label, url){
   return card;
 }
 
+function buildInlineLink(label, url){
+  let destination;
+  try{
+    destination = new URL(url);
+  }catch{
+    return null;
+  }
+  if(!label || !["http:", "https:", "mailto:"].includes(destination.protocol)) return null;
+
+  const link = document.createElement("a");
+  link.className = "bubble-inline-link";
+  link.href = destination.href;
+  if(destination.protocol !== "mailto:"){
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+  }
+  link.textContent = label;
+
+  const icon = document.createElement("i");
+  icon.dataset.lucide = "arrow-up-right";
+  icon.setAttribute("aria-hidden", "true");
+  link.appendChild(icon);
+  return link;
+}
+
 const reducedTiltMotion = matchMedia("(prefers-reduced-motion: reduce)");
 
 /** Builds a project card: a cover image with a bottom gradient and a
@@ -188,7 +213,7 @@ function renderRichContentFragment(container, text){
 
   while((match = pattern.exec(text)) !== null){
     const before = text.slice(lastIndex, match.index);
-    if(before.trim()){
+    if(before && (before.trim() || match[13] !== undefined || container.lastElementChild?.matches(".bubble-inline-link"))){
       const span = document.createElement("span");
       span.className = "bubble-text";
       span.textContent = before;
@@ -227,6 +252,9 @@ function renderRichContentFragment(container, text){
       // project card match: [[card: title | image | url]], image/url optional
       const card = buildProjectCard(match[10].trim(), match[11]?.trim(), match[12]?.trim());
       appendProjectCard(container, card);
+    } else if(match[13] !== undefined){
+      const link = buildInlineLink(match[13].trim(), match[14].trim());
+      container.append(link ?? match[13].trim());
     }
 
     lastIndex = pattern.lastIndex;
