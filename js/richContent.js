@@ -108,12 +108,17 @@ function buildInlineLink(label, url){
     link.target = "_blank";
     link.rel = "noopener noreferrer";
   }
-  link.textContent = label;
+  const end = label.match(/.$/u)[0];
+  link.textContent = label.slice(0, -end.length);
+  const tail = document.createElement("span");
+  tail.className = "bubble-inline-link-tail";
+  tail.textContent = end;
 
   const icon = document.createElement("i");
   icon.dataset.lucide = "arrow-up-right";
   icon.setAttribute("aria-hidden", "true");
-  link.appendChild(icon);
+  tail.appendChild(icon);
+  link.appendChild(tail);
   return link;
 }
 

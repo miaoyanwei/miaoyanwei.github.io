@@ -78,7 +78,11 @@
 .bubble-inline-link:focus-visible{
   outline:2px solid var(--vbg-focus);
 }
+.bubble-inline-link-tail{
+  white-space:nowrap;
+}
 .bubble-inline-link .lucide{
+  display:inline-block;
   width:1em;
   height:1em;
   vertical-align:-0.15em;
