@@ -26,7 +26,7 @@
   },
   {
     "question": "What's your contact information?",
-    "answer": "E-mail me at [[link: myanwei@gmail.com | mailto:myanwei@gmail.com]] if you've got some business to talk about. Or follow me on [[link: my Instagram | https://www.instagram.com/miaoblabla/]] if you want to see some fun stuff."
+    "answer": "E-mail me at [[link: myanwei@gmail.com | mailto:myanwei@gmail.com]] if you've got some business to talk about. Or follow me on [[link: my Instagram | https://www.instagram.com/miaoblabla/]] if you want to learn some fun stuff."
   },
     {
     "question": "What's your weakness?",
@@ -58,7 +58,7 @@
   },
   {
     "question": "What is your educational background?",
-    "answer": "I have:\n- An MSc in Human-Computer Interaction from the University of Siegen\n- An MA in Interaction Design from Loughborough University\n- A BEng in Industrial Design from Guangdong Ocean University\n[[bubble]]\nHmm, yeah. I’d say I have a pretty solid grounding in design.\n[[suggest: Why did you become a designer?]]"
+    "answer": "I have:\n- A Master of Science (MSc) in Human-Computer Interaction from the University of Siegen\n- A Master of Arts (MA) in Interaction Design from Loughborough University\n- A BEng in Industrial Design from Guangdong Ocean University\n[[bubble]]\nHmm, yeah. I’d say I have a pretty solid grounding in design.\n[[suggest: Why are you so into design?]]"
   },
   {
     "question": "What have you been working on? What's your work experience?",
@@ -73,8 +73,8 @@
     "answer": "I generally follow the Double Diamond.\n- I start by understanding the problem, who I’m designing for, and what they need.\n- Based on what I learn, I define the design goals before sketching so I can focus on the right problem and avoid unnecessary iteration.\n- With those goals in place, I design screens within the user flows so each step feels clear and consistent."
   },
   {
-    "question": "Why did you become a designer?",
-    "answer": "I’ve loved making things since I was a kid, and I’ve always found it easy to put myself in other people’s shoes. Design lets me do both: understand what someone is struggling with and make something that helps.\n[[bubble]]\nFun fact. Before university, I took a career test, and designer was my top career match.\n[[suggest: What designer traits do you have?]]"
+    "question": "Why are you so into design?",
+    "answer": "There’s no single reason, but it goes back to when I was a kid. I loved drawing and was pretty good at it, so I figured I’d do something creative when I grew up. Then, in school, I was fascinated by great inventors. Designers are basically inventors, making things to solve people’s problems. So I kind of did end up doing what I dreamed of as a kid.\n[[bubble]]\nFun fact. Before university, I took a career test, and designer was my top match.\n[[suggest: What designer traits do you have?]]"
   },
   {
     "question": "What designer traits do you have? What are your strengths as a designer?",
