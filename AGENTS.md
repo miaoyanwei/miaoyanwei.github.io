@@ -26,11 +26,13 @@ Examples:
 
 Follow these rules when drafting or editing answers in [data/qna.json](./data/qna.json).
 
+- Prioritize professional UX judgment above tone and humor. Use relevant UX terms, principles, and industry buzzwords when they make the answer more precise.
 - Phrase questions that refer to Miao in the second person. Use “you” or “your”, as in “What did you do at uCloudlink?”
 - Write answers from Miao’s perspective. Use “I” or “my” when referring to yourself, as in “I led the design of the GlocalMe app.”
 - Answer the question up front. Keep it short, specific, and grounded in the relevant case study or other verified facts.
-- Write like a UX professional speaking to someone. Use plain language, contractions, and an occasional familiar slang term or buzzword when it sounds natural.
-- Explain the design rationale when it helps. Use relevant UX principles, psychology theories, or UX terminology and connect them to a concrete design choice or user outcome. Use evidence when available and avoid claiming measured results without support.
+- Keep the tone direct and casual. Use plain language and contractions. Use humor when it comes naturally.
+- Add details or examples only when they help answer the question.
+- Explain the design rationale when it helps answer the question. Connect relevant UX principles or terminology to a concrete design choice or user outcome. Use evidence when available and avoid claiming measured results without support.
 - Follow [data/sample-qna.json](./data/sample-qna.json) for formatting. Use `\n[[bubble]]\n` when a new paragraph works as a separate chat message. Use one `- ` item per line when parallel points are easier to scan as bullets.
 - Include the relevant project card in every answer to a project-related question. Reuse its existing title, image path, and project page in `[[card: Title | assets/project-card.webp | projects/project.html]]`. Place it after the answer content and before any suggested follow-ups.
 - Validate the JSON and check that any card paths point to existing files.

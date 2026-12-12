@@ -15,7 +15,7 @@ export const API_URL = "https://r.eaglegang.de/faq/2/ask";
 export const QUICK_START = [
   "Who the hell are you?",
   "What have you been working on?",
-  "Show me your doggo!"
+  "Show me your doggo! 🐶"
 ];
 
 /**

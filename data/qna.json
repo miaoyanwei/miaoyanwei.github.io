@@ -14,7 +14,11 @@
   },
   {
     "question": "Who are you? What do you do? Tell me about you.",
-    "answer": "I’m Yanwei Miao. I’m still trying to come up with a better answer to this question. But for now, the important bit is that I’m a User Experience Designer, I’ve been doing this since 2017, and I genuinely love what I do!\n[[file: YanweiMiao-UX.pdf | https://miaoyanwei.github.io/assets/YanweiMiao-UX.pdf]]\n[[suggest: What's your professional experience? | What's your educational background?]]"
+    "answer": "I’m Yanwei Miao, a UX designer. I’ve been crafting digital experiences since 2017.\n[[bubble]]\nI’m also a dog mom, a bolognese genius, and a fry scream learner.\n[[suggest: What's your work experience? | What's your educational background? | Give me your CV.]]"
+  },
+  {
+    "question": "Can I have your resume or curriculum vitae (CV)?",
+    "answer": "Here you go.\n[[file: YanweiMiao-UX.pdf | https://miaoyanwei.github.io/assets/YanweiMiao-UX.pdf]]"
   },
   {
     "question": "Where are you based?",
@@ -38,11 +42,11 @@
   },
   {
     "question": "Show me your doggo!",
-    "answer": "My Furball is a fluffy chocolate toy poodle, he's a dumb dog, but he's somewhat brave (reckless) and caring (meddling).\n![Furball](https://miaoyanwei.github.io/assets/furball.jpg)\n[[bubble]]\nI made a whole bunch emojis based on Furball’s everyday cute little moments and published them as an emoji pack. Wanna see?\n[[suggest: Show me Furball emojis!]]"
+    "answer": "Furball is a fluffy chocolate toy poodle. He’s a 10-year-old dumb baby, but he’s somewhat brave (reckless) and caring (meddling).\n![Furball](https://miaoyanwei.github.io/assets/furball.jpg)\n[[bubble]]\nI made a Furball emoji pack. Wanna see?\n[[suggest: Show me Furball emojis!]]"
   },
   {
     "question": "Show me Furball emojis!",
-    "answer": "If you use WeChat, you can use Furball in your chats 🐶\n![Furball emojis](https://miaoyanwei.github.io/assets/furball-emojis.gif)\n[Furball emoji pack for Wechat](https://sticker.weixin.qq.com/cgi-bin/mmemoticon-bin/emoticonview?oper=single&t=shop/detail&productid=aL2PCfwK/89qO7sF6/+I+UDhfwEjhec2ZNvdnLLJRd/Nq+W/62+5p/p8BshCFymX/9FjS91mXwM0K2c1UTzmbbi1aUzobf4oAMxuLd6pE2RM=)"
+    "answer": "I based these emojis on Furball’s everyday cute little moments. If you use WeChat, you can use Furball in your chats.\n![Furball emojis](https://miaoyanwei.github.io/assets/furball-emojis.gif)\n[Furball emoji pack for Wechat](https://sticker.weixin.qq.com/cgi-bin/mmemoticon-bin/emoticonview?oper=single&t=shop/detail&productid=aL2PCfwK/89qO7sF6/+I+UDhfwEjhec2ZNvdnLLJRd/Nq+W/62+5p/p8BshCFymX/9FjS91mXwM0K2c1UTzmbbi1aUzobf4oAMxuLd6pE2RM=)"
   },
   {
     "question": "Your dog is cute and sweet!",
