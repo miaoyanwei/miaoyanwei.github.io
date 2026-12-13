@@ -9,8 +9,8 @@
 .msg.user{ align-self:flex-end; align-items:flex-end; }
 .msg.bot{ align-self:flex-start; align-items:flex-start; }
 .msg.bot:has(> .bubble){ width:100%; max-width:100%; }
-/* consecutive bot bubbles stack flush: cancel the chat-scroll gap */
-.msg.bot:has(> .bubble) + .msg.bot:has(> .bubble){ margin-top:calc(-1 * var(--chat-gap)); }
+/* Continuations share the preceding bubble's reply. */
+.msg--continuation{ margin-block-start:calc(-1 * var(--chat-gap)); }
 
 .bubble,
 .chip{
@@ -39,6 +39,8 @@
   color:var(--text);
   background:transparent;
 }
+.msg:has(+ .msg--continuation) > .bubble{ padding-block-end:var(--vbg-space-1); }
+.msg--continuation > .bubble{ padding-block-start:var(--vbg-space-1); }
 .msg.user .bubble{
   border-color:transparent;
   background:var(--bg);

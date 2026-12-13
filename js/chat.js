@@ -122,9 +122,8 @@ function buildChipsRow(questions){
 /** Renders a bot answer as one or more consecutive bubbles — split the
  *  text with `[[bubble]]` to send it as two (or more) grouped replies,
  *  the way a person might follow up with a second message right after
- *  the first. Bubbles share the same spacing as any other message
- *  (see .chat-scroll's gap in css/layout.css) — no special tightened
- *  gap between them. Each bubble gets its own rich content (images/
+ *  the first. Continuation bubbles use tighter spacing. Each bubble
+ *  gets its own rich content (images/
  *  file cards/link cards); the trailing row of suggested follow-up
  *  questions, if any, lands on the last bubble only. One notification
  *  sound plays for the whole answer, not per bubble. */
@@ -140,6 +139,7 @@ export function addBotMessage(text, fallbackSuggestions = []){
 
     const wrap = document.createElement("div");
     wrap.className = "msg bot";
+    if(index > 0) wrap.classList.add("msg--continuation");
     const bubble = document.createElement("div");
     bubble.className = "bubble";
     renderRichContent(bubble, bubbleText);

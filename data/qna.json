@@ -30,7 +30,7 @@
   },
     {
     "question": "What's your weakness?",
-    "answer": "When I’m too excited, I sometimes want to dump all the ideas in my head at once, and I start talking a bit incoherently. Trust me, I’m just too excited and trying to express too many things in my second language at the same time. Which usually means I have a good bunch of exciting thoughts in my head. So please calm me down, or just give me a moment to organise myself. I’m usually quite self-aware of it."
+    "answer": "Recently I noticed that when I get excited, I try to dump all the ideas in my head at once, and I can get a bit hard to follow."
   },
   {
     "question": "Who is your boyfriend's brother?",
@@ -53,8 +53,8 @@
     "answer": "Thanks! You've got taste."
   },
   {
-    "question": "What tools, techniques and technologies are you familiar with?",
-    "answer": "I use a lot of tools for different purposes. My best design and prototyping companion is Figma, I also use Miro, Notion, etc. for brainstorming, planning, researching, and analysing. I do simple coding tasks as well, mainly frontend technologies like HTML, CSS, and JavaScript. And like everybody else nowadays, I'm also a heavy user of LLMs, other than coding, I also use them for research, brainstorming, ideation, and sometimes design critics. They can be very good assistants."
+    "question": "What tools do you use?",
+    "answer": "I mainly use Figma for wireframing and prototyping. Lately, I’ve been using it for some simple motion design too."
   },
   {
     "question": "What is your educational background?",
@@ -62,7 +62,7 @@
   },
   {
     "question": "What have you been working on? What's your work experience?",
-    "answer": "- Currently, I’m working at a Berlin-based start-up, helping build the Consenter ecosystem from 0 to 1.\n- Before that, I worked in-house at a telecommunications company, leading the design of GlocalMe mobile application.\n[[bubble]]\nI’ve also worked on research and consultancy projects with organisations including Fraunhofer ISI, the Max Planck Institute for Meteorology, Favorite Medium, etc.\n[[card: Consenter | assets/consenter-card.webp | projects/consenter.html]]\n[[card: GlocalMe | assets/glocalme-card.webp | projects/glocalme.html]]\n[[suggest: What are your other projects?]]"
+    "answer": "I’m working at a Berlin-based start-up, helping build the Consenter ecosystem from 0 to 1. Before that, I led the design of the GlocalMe app at a telecommunications company.\n[[bubble]]\nI’ve also worked on research and consultancy projects with organisations like Fraunhofer ISI, the Max Planck Institute for Meteorology, and Favorite Medium.\n[[card: Consenter | assets/consenter-card.webp | projects/consenter.html]]\n[[card: GlocalMe | assets/glocalme-card.webp | projects/glocalme.html]]\n[[suggest: What are your other projects?]]"
   },
   {
     "question": "What are your other projects?",
@@ -70,7 +70,7 @@
   },
   {
     "question": "What’s your design workflow like?",
-    "answer": "I generally follow the Double Diamond.\n- I start by understanding the problem, who I’m designing for, and what they need.\n- Based on what I learn, I define the design goals before sketching so I can focus on the right problem and avoid unnecessary iteration.\n- With those goals in place, I design screens within the user flows so each step feels clear and consistent."
+    "answer": "I generally follow the Double Diamond.\n- I start by getting to know who I’m designing for and what they need.\n- I use what I learn to identify the problems and define the design goals.\n- Then I look for solutions to those problems.\n- Once I have a solution to explore, I map out how people would use it and design the screens around those user flows so the experience feels intuitive and consistent.\n[[bubble]]\nI still follow the same process with AI. It helps me move faster, so I can iterate more often and keep refining."
   },
   {
     "question": "Why are you so into design?",
@@ -78,11 +78,11 @@
   },
   {
     "question": "What designer traits do you have? What are your strengths as a designer?",
-    "answer": "I’m a little obsessive about keeping things organised. I guess that comes in handy as a designer. To me, design is the art of creating order from chaos."
+    "answer": "I’m a little obsessive about keeping things organised. I guess that comes in handy as a designer. I believe “design is the art of creating order from chaos.”"
   },
   {
     "question": "What is the challenge or problem of being a UX designer?",
-    "answer": "One challenge of being a UX designer is that we’re trained to be empathetic. We’re taught to be a good listener, understand people’s frustrations and needs, and avoid judging or dismissing their experiences. We try to see things from different perspectives so that we can design solutions that genuinely address users’ problems.\nBut I think that same quality can sometimes make designers vulnerable. When you’re used to listening, understanding, and trying to accommodate different perspectives, it can be difficult to separate empathy from taking on responsibilities that are not yours.\nI’ve seen designers struggle with this, and I’m part of that group myself. I think one of the things we need to learn is how to stay empathetic and open while also maintaining boundaries. I’m still learning how to do that myself."
+    "answer": "For me, one of the hardest parts of UX is staying empathetic while setting boundaries. I was trained to listen to everyone and understand where they’re coming from, but I can end up taking on things that aren’t mine to solve. I’m still learning how to draw that line."
   },
   {
     "question": "What is Consenter?",
