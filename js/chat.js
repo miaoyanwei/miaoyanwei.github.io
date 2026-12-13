@@ -23,7 +23,10 @@ function scrollToBottom(){
 }
 
 function prepareReplyStream(bubble, step){
-  for(const child of bubble.children){
+  const contents = Array.from(bubble.children).flatMap(child =>
+    child.matches(".bubble-paragraph") ? Array.from(child.children) : [child]
+  );
+  for(const child of contents){
     if(child.classList.contains("bubble-text")){
       const parts = child.textContent.split(/(\S+)/);
       child.replaceChildren(...parts.map((part, index)=>{

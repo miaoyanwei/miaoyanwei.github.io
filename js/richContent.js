@@ -191,6 +191,35 @@ function appendProjectCard(container, card){
 /** Parses `text` for embedded rich content and appends the resulting
  *  DOM (text spans, images, file cards, link cards) into `container`. */
 export function renderRichContent(container, text){
+  for(const section of text.split(/\r?\n[ \t]*\r?\n/)){
+    const fragment = document.createDocumentFragment();
+    renderRichContentSection(fragment, section);
+    appendContentBlocks(container, fragment);
+  }
+}
+
+function appendContentBlocks(container, fragment){
+  let paragraph;
+  for(const node of Array.from(fragment.childNodes)){
+    const isInline = node.nodeType === Node.TEXT_NODE ||
+      node.matches(".bubble-text, .bubble-inline-link, .bubble-signature");
+    if(!isInline){
+      paragraph = null;
+      container.appendChild(node);
+      continue;
+    }
+
+    if(!paragraph){
+      if(node.classList?.contains("bubble-text")) node.textContent = node.textContent.trimStart();
+      paragraph = document.createElement("p");
+      paragraph.className = "bubble-paragraph";
+      container.appendChild(paragraph);
+    }
+    paragraph.appendChild(node);
+  }
+}
+
+function renderRichContentSection(container, text){
   const bulletBlocks = /^(?:-[ \t]+\S[^\r\n]*(?:\r?\n|$))+/gm;
   let lastIndex = 0;
 
