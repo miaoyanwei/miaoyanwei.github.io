@@ -86,23 +86,11 @@
   },
   {
     "question": "What is Consenter?",
-    "answer": "Consenter is a set of tools that helps people make informed decisions about sharing their data. The cookie banner explains why a site asks for data and what the benefits and risks are. The Consent Agent presents one purpose at a time and lets people reuse their choices across sites. Consenter Manager helps website owners set up and update consent requests.\n[[card: Consenter | assets/consenter-card.webp | projects/consenter.html]]\n[[suggest: What problems does Consenter address? | What is your role in Consenter?]]"
+    "answer": "Consenter aims to improve how people give and manage consent in Europe. It has two main products: Consenter Agent and Consenter Manager.\n[[card: Consenter | assets/consenter-card.webp | projects/consenter.html]]\n[[suggest: What is your role in Consenter?]]"
   },
   {
     "question": "What is your role in Consenter?",
-    "answer": "As the only UX designer on the team since the beginning, I translated the founder’s conceptual ideas into concrete product structures and experiences.\n[[bubble]]\nI built the information architecture for both Consenter Agent and Consenter Manager from scratch, as well as other experience layers, e.g. Consenter Banner. I also defined the main user flows, interactions, and wireframes. I tried to help shape how the whole Consenter ecosystem works from a user’s perspective.\n[[card: Consenter | assets/consenter-card.webp | projects/consenter.html]]"
-  },
-  {
-    "question": "What is the Consenter Agent?",
-    "answer": "The Consenter Agent is a consumer-facing part of the Consenter ecosystem that allows people to give and manage consent across services and contexts.\n[[video: assets/projects/consenter/consenter-video-01.mp4]]\n[[card: Consenter | assets/consenter-card.webp | projects/consenter.html]]"
-  },
-  {
-    "question": "What is the Consenter Manager?",
-    "answer": "Consenter Manager is a web tool that helps website owners set up and update consent requests. It breaks setup into short steps to reduce cognitive load and gives immediate visual feedback on how each choice affects visitors’ privacy, helping owners spot lower-risk options.\n[[video: assets/projects/consenter/consenter-video-10.mp4]]\n[[card: Consenter | assets/consenter-card.webp | projects/consenter.html]]"
-  },
-  {
-    "question": "What problems does Consenter address?",
-    "answer": "There are three big problems we’re trying to tackle:\n[[bubble]]\n- Lack of transparency. People often don’t know what happens to their data or why it’s being used.\n- Deceptive design. Consent banners can be designed to push people into saying “yes” without really understanding what they’re agreeing to.\n- Consent fatigue. People see consent banners everywhere.\n[[bubble]]\nResearch shows that when people better understand how their data is used, consent rates actually increase. Therefore, our ultimate goal is to establish an industry standard that helps restore people’s trust in data-driven innovation and services.\n[[card: Consenter | assets/consenter-card.webp | projects/consenter.html]]"
+    "answer": "I helped turn the founder’s ideas into a product. I shaped the information architecture, mapped the user flows, and designed the interactions and wireframes.\n[[card: Consenter | assets/consenter-card.webp | projects/consenter.html]]"
   },
   {
     "question": "What did you do at uCloudlink?",
