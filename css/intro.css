@@ -8,7 +8,6 @@
   pointer-events:none;
   z-index:3;
   color:var(--text);
-  mask-image:linear-gradient(to top, transparent, var(--vbg-surface-contrast) 11%);
 }
 .hand-intro[hidden]{
   display:none;
