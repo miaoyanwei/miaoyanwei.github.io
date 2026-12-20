@@ -91,3 +91,11 @@ document.querySelectorAll(".case-video-frame > video").forEach(video => {
   }
   updateToggle();
 });
+
+/* Doubles each gallery track so its upward loop has no seam. */
+document.querySelectorAll(".case-screen-gallery__track").forEach(track => {
+  for(const img of [...track.children]){
+    track.append(img.cloneNode());
+  }
+  track.classList.add("is-looping");
+});

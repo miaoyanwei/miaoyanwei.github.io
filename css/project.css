@@ -368,6 +368,47 @@ img.case-image--wide{
 @media (hover:hover) and (prefers-reduced-motion:no-preference){
   .case-video-toggle{ transition:opacity var(--video-toggle-fade) ease; }
 }
+/* GlocalMe screen gallery: columns loop upward; js/project.js doubles
+   each track so translateY(-50%) lands on an identical frame */
+.case-screen-gallery{
+  display:grid;
+  grid-template:minmax(0, 1fr) / repeat(6, minmax(0, 1fr));
+  gap:var(--gap-s);
+  place-items:stretch;
+  overflow:hidden;
+}
+.case-screen-gallery__column{
+  min-height:0;
+  overflow:hidden;
+}
+.case-screen-gallery__track{
+  display:flex;
+  flex-direction:column;
+  gap:var(--gap-s);
+}
+.case-screen-gallery__track > img{
+  display:block;
+  width:100%;
+  height:auto;
+  border-radius:var(--radius-media);
+}
+@media (prefers-reduced-motion:no-preference){
+  .case-screen-gallery__track.is-looping{
+    /* the gap after the last original image completes the cycle */
+    padding-block-end:var(--gap-s);
+    animation:case-screen-gallery-scroll var(--gallery-scroll-duration) linear infinite;
+  }
+  .case-screen-gallery__column:nth-child(even) .case-screen-gallery__track{
+    animation-duration:calc(var(--gallery-scroll-duration) * 1.25);
+    animation-delay:calc(var(--gallery-scroll-duration) * -0.5);
+  }
+  .case-screen-gallery__column:has(img:hover) .case-screen-gallery__track{
+    animation-play-state:paused;
+  }
+}
+@keyframes case-screen-gallery-scroll{
+  to{ transform:translateY(-50%); }
+}
 .case-media{
   --case-media-height:calc(100dvh - 2 * var(--case-page-padding));
   width:100%;
@@ -537,6 +578,8 @@ img.case-image--wide{
   }
   .case-image-triptych > img{ height:auto; }
   .case-image-triptych > img:first-child{ grid-row:auto; }
+  .case-screen-gallery{ grid-template-columns:repeat(3, minmax(0, 1fr)); }
+  .case-screen-gallery__column:nth-child(n+4){ display:none; }
 }
 @media (max-width:400px){
   .case-goals{ grid-template-columns:minmax(0, 1fr); }
