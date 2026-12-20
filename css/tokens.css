@@ -43,6 +43,7 @@
   --tilt-return:1000ms;
   --tilt-follow:400ms;
   --tilt-glare-fade:300ms;
+  --video-toggle-fade:200ms;
   --tilt-ease:cubic-bezier(0.22, 1, 0.36, 1);
   --tilt-glare-opacity:.32;
   --stagger-dur:500ms;

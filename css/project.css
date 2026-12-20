@@ -348,6 +348,26 @@ img.case-image--wide{
   object-fit:cover;
   transform:scale(1.01);
 }
+/* pause/resume toggle in the frame's corner (js/project.js) */
+.case-video-toggle{
+  position:absolute;
+  right:var(--gap-s);
+  bottom:var(--gap-s);
+  z-index:1;
+}
+.case-video-toggle[data-variant="outline"]:where(:not(:hover, :active)){
+  background:var(--vbg-surface-primary);
+}
+/* appears while the pointer is over the video or the toggle has keyboard
+   focus; devices without hover always show it */
+@media (hover:hover){
+  .case-video-toggle{ opacity:0; }
+  .case-video-frame:hover .case-video-toggle,
+  .case-video-toggle:focus-visible{ opacity:1; }
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  .case-video-toggle{ transition:opacity var(--video-toggle-fade) ease; }
+}
 .case-media{
   --case-media-height:calc(100dvh - 2 * var(--case-page-padding));
   width:100%;
@@ -379,7 +399,7 @@ img.case-image--wide{
   max-height:100%;
   object-fit:contain;
   transform:none;
-  clip-path:inset(1px);
+  clip-path:inset(2px); /* trims the grey edge baked into the file */
 }
 .case-image-triptych{
   display:grid;

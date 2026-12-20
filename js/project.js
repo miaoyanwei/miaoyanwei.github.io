@@ -58,3 +58,36 @@ document.querySelectorAll(".case-comparison__range").forEach(range => {
   updateComparison();
   range.hidden = false;
 });
+
+/* Pause/resume button on each case study video. Autoplay is
+   skipped when the visitor prefers reduced motion. */
+const ICON_ATTRS = 'class="lucide" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"';
+const PAUSE_ICON = `<svg ${ICON_ATTRS}><rect x="14" y="4" width="4" height="16" rx="1"/><rect x="6" y="4" width="4" height="16" rx="1"/></svg>`;
+const PLAY_ICON = `<svg ${ICON_ATTRS}><polygon points="6 3 20 12 6 21 6 3"/></svg>`;
+const prefersReducedMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+document.querySelectorAll(".case-video-frame > video").forEach(video => {
+  const toggle = document.createElement("button");
+  toggle.type = "button";
+  toggle.className = "vbg-button icon-button case-video-toggle";
+  toggle.dataset.variant = "outline";
+  video.parentElement.append(toggle);
+
+  function updateToggle() {
+    toggle.innerHTML = video.paused ? PLAY_ICON : PAUSE_ICON;
+    toggle.setAttribute("aria-label", video.paused ? "Play video" : "Pause video");
+  }
+
+  toggle.addEventListener("click", () => {
+    if(video.paused) video.play().catch(() => {});
+    else video.pause();
+  });
+  video.addEventListener("play", updateToggle);
+  video.addEventListener("pause", updateToggle);
+
+  if(prefersReducedMotion){
+    video.autoplay = false;
+    video.pause();
+  }
+  updateToggle();
+});
