@@ -34,7 +34,7 @@ Follow these rules when drafting or editing answers in [data/qna.json](./data/qn
 - Add details or examples only when they help answer the question.
 - Explain the design rationale when it helps answer the question. Connect relevant UX principles or terminology to a concrete design choice or user outcome. Use evidence when available and avoid claiming measured results without support.
 - Follow [data/sample-qna.json](./data/sample-qna.json) for formatting. Use `\n[[bubble]]\n` when a new paragraph works as a separate chat message. Use one `- ` item per line when parallel points are easier to scan as bullets.
-- Include the relevant project card in every answer to a project-related question. Reuse its existing title, image path, and project page in `[[card: Title | assets/project-card.webp | projects/project.html]]`. Place it after the answer content and before any suggested follow-ups.
+- Include the relevant project card in every answer to a project-related question. Reference the project by its key in [js/projects.js](./js/projects.js), as in `[[card: consenter]]`. Keep each project's title, card image, page, and year only in that file, and add new projects there. Place it after the answer content and before any suggested follow-ups.
 - Validate the JSON and check that any card paths point to existing files.
 
 ## Design System

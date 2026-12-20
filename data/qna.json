@@ -62,7 +62,7 @@
   },
   {
     "question": "What have you been working on? What's your work experience?",
-    "answer": "I’m working at a Berlin-based start-up, helping build the Consenter ecosystem from 0 to 1. Before that, I led the design of the GlocalMe app at a telecommunications company.\n[[bubble]]\nI’ve also worked on research and consultancy projects with organisations like Fraunhofer ISI, the Max Planck Institute for Meteorology, and Favorite Medium.\n[[card: Consenter | assets/consenter-card.webp | projects/consenter.html]]\n[[card: GlocalMe | assets/glocalme-card.webp | projects/glocalme.html]]\n[[suggest: What are your other projects?]]"
+    "answer": "I’m working at a Berlin-based start-up, helping build the Consenter ecosystem from 0 to 1. Before that, I led the design of the GlocalMe app at a telecommunications company.\n[[bubble]]\nI’ve also worked on research and consultancy projects with organisations like Fraunhofer ISI, the Max Planck Institute for Meteorology, and Favorite Medium.\n[[card: consenter]]\n[[card: glocalme]]\n[[suggest: What are your other projects?]]"
   },
   {
     "question": "What are your other projects?",
@@ -86,19 +86,19 @@
   },
   {
     "question": "What is Consenter?",
-    "answer": "Consenter aims to improve how people give and manage consent in Europe. It has two main products: Consenter Agent and Consenter Manager.\n[[card: Consenter | assets/consenter-card.webp | projects/consenter.html]]\n[[suggest: What is your role in Consenter?]]"
+    "answer": "Consenter aims to improve how people give and manage consent in Europe. It has two main products: Consenter Agent and Consenter Manager.\n[[card: consenter]]\n[[suggest: What is your role in Consenter?]]"
   },
   {
     "question": "What is your role in Consenter?",
-    "answer": "I helped turn the founder’s ideas into a product. I shaped the information architecture, mapped the user flows, and designed the interactions and wireframes.\n[[card: Consenter | assets/consenter-card.webp | projects/consenter.html]]"
+    "answer": "I helped turn the founder’s ideas into a product. I shaped the information architecture, mapped the user flows, and designed the interactions and wireframes.\n[[card: consenter]]"
   },
   {
     "question": "What did you do at uCloudlink?",
-    "answer": "I led UX design for the GlocalMe app and also worked on web and SaaS products. I gathered requirements across teams, planned releases with R&D, and oversaw final design delivery.\n[[card: GlocalMe | assets/glocalme-card.webp | projects/glocalme.html]]"
+    "answer": "I led UX design for the GlocalMe app and also worked on web and SaaS products. I gathered requirements across teams, planned releases with R&D, and oversaw final design delivery.\n[[card: glocalme]]"
   },
   {
     "question": "What is GlocalMe?",
-    "answer": "GlocalMe helps you stay online while travelling. The app lets you buy data packages, track your usage, and manage your GlocalMe Wi-Fi device in one place.\n[[card: GlocalMe | assets/glocalme-card.webp | projects/glocalme.html]]"
+    "answer": "GlocalMe helps you stay online while travelling. The app lets you buy data packages, track your usage, and manage your GlocalMe Wi-Fi device in one place.\n[[card: glocalme]]"
   },
   {
     "question": "What is Home Energy Recommender System Project at Fraunhofer ISI?",

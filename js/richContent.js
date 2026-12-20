@@ -6,6 +6,7 @@
    ========================================================= */
 
 import { RICH_PATTERN, SUGGEST_PATTERN, BUBBLE_SPLIT_PATTERN } from "./config.js";
+import { PROJECTS } from "./projects.js";
 
 /** Matches youtube.com/watch?v=ID, youtu.be/ID, and youtube.com/embed/ID. */
 const YOUTUBE_RE = /(?:youtube\.com\/(?:watch\?v=|embed\/)|youtu\.be\/)([\w-]{6,})/i;
@@ -124,10 +125,11 @@ function buildInlineLink(label, url){
 
 const reducedTiltMotion = matchMedia("(prefers-reduced-motion: reduce)");
 
-/** Builds a project card: a cover image with a bottom gradient and a
- *  title clamped to 2 lines. Links out when `url` is given. Without an
+/** Builds a project card: a cover image with a bottom gradient, a
+ *  title clamped to 2 lines and an optional year below it. Links out
+ *  when `url` is given. Without an
  *  image, or until it loads, the card shows its shimmer background. */
-function buildProjectCard(title, image, url){
+function buildProjectCard(title, year, image, url){
   const hitArea = document.createElement("div");
   hitArea.className = "t-tilt";
   const card = document.createElement(url ? "a" : "div");
@@ -138,8 +140,14 @@ function buildProjectCard(title, image, url){
     card.rel = "noopener noreferrer";
   }
 
-  card.innerHTML = `<span class="t-tilt-glare" aria-hidden="true"></span><span class="project-card-title"></span>`;
+  card.innerHTML = `<span class="t-tilt-glare" aria-hidden="true"></span><span class="project-card-text"><span class="project-card-title"></span></span>`;
   card.querySelector(".project-card-title").textContent = title;
+  if(year){
+    const yearEl = document.createElement("span");
+    yearEl.className = "project-card-year";
+    yearEl.textContent = year;
+    card.querySelector(".project-card-text").appendChild(yearEl);
+  }
 
   if(image){
     const img = document.createElement("img");
@@ -247,7 +255,7 @@ function renderRichContentFragment(container, text){
 
   while((match = pattern.exec(text)) !== null){
     const before = text.slice(lastIndex, match.index);
-    if(before && (before.trim() || match[13] !== undefined || container.lastElementChild?.matches(".bubble-inline-link"))){
+    if(before && (before.trim() || match[11] !== undefined || container.lastElementChild?.matches(".bubble-inline-link"))){
       const span = document.createElement("span");
       span.className = "bubble-text";
       span.textContent = before;
@@ -283,12 +291,16 @@ function renderRichContentFragment(container, text){
       // [svg] token -> inline signature mark
       container.appendChild(buildSignatureSvg());
     } else if(match[10] !== undefined){
-      // project card match: [[card: title | image | url]], image/url optional
-      const card = buildProjectCard(match[10].trim(), match[11]?.trim(), match[12]?.trim());
-      appendProjectCard(container, card);
-    } else if(match[13] !== undefined){
-      const link = buildInlineLink(match[13].trim(), match[14].trim());
-      container.append(link ?? match[13].trim());
+      // project card match: [[card: key]], details come from js/projects.js
+      const project = PROJECTS[match[10].trim().toLowerCase()];
+      if(project){
+        appendProjectCard(container, buildProjectCard(project.title, project.year, project.image, project.url));
+      } else {
+        console.warn(`Unknown project card: ${match[10]}`);
+      }
+    } else if(match[11] !== undefined){
+      const link = buildInlineLink(match[11].trim(), match[12].trim());
+      container.append(link ?? match[11].trim());
     }
 
     lastIndex = pattern.lastIndex;

@@ -278,11 +278,15 @@
   transition:opacity .3s ease;
 }
 .project-card-image.is-loaded{ opacity:1; }
-.project-card-title{
+.project-card-text{
   position:absolute;
   inset-inline:var(--gap-s);
   bottom:var(--gap-s);
   z-index:1;
+  display:flex;
+  flex-direction:column;
+}
+.project-card-title{
   font-size:var(--font-card-title-size);
   font-weight:var(--vbg-weight-medium);
   line-height:1.3;
@@ -290,6 +294,12 @@
   -webkit-line-clamp:2;
   -webkit-box-orient:vertical;
   overflow:hidden;
+}
+.project-card-year{
+  font-size:var(--font-card-meta-size);
+  line-height:1.4;
+  color:var(--muted);
+  font-variant-numeric:tabular-nums;
 }
 a.project-card:focus-visible{ outline:2px solid var(--vbg-focus); outline-offset:-2px; }
 
